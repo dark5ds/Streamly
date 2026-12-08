@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streamly - Studio</title>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <!-- Importando o Fabric.js via CDN para facilitar o início -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+</head>
+<body>
+
+    <div id="app-container">
+        <!-- Barra Lateral de Ferramentas (Será preenchida depois) -->
+        <aside id="toolbar">
+            <button id="btn-add-rect">Adicionar Retângulo</button>
+            <button id="btn-add-text">Adicionar Texto</button>
+            <hr>
+            <button id="btn-export">Exportar PNG</button>
+        </aside>
+
+        <!-- Área do Canvas (Onde a mágica acontece) -->
+        <main id="canvas-area">
+            <div class="canvas-container-wrapper">
+                <canvas id="main-canvas"></canvas>
+            </div>
+        </main>
+
+        <!-- Painel de Propriedades (Será preenchido depois) -->
+        <aside id="properties-panel">
+            <h3>Propriedades</h3>
+            <div id="controls">
+                <!-- Aqui os controles de cor/tamanho vão aparecer dinamicamente -->
+                <p>Selecione um objeto</p>
+            </div>
+
+            <hr>
+            <h3>Camadas</h3>
+            <div id="layers-list"></div>
+        </aside>
+    </div>
+
+    <!-- Scripts do Projeto -->
+     <script src="core/engine.js"></script>
+    <script src="core/animation.js"></script>
+    <script src="core/export.js"></script>
+    <script src="editor/properties-panel.js"></script>
+    <script src="editor/layers-panel.js"></script> 
+    <script src="js/app.js"></script>
+</body>
+</html>

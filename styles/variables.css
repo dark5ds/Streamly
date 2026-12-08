@@ -1,0 +1,14 @@
+:root {
+    /* Cores do Tema Dark (Padrão) */
+    --bg-darker: #121212;
+    --bg-dark: #1e1e1e;
+    --bg-light: #2d2d2d;
+    --text-main: #e0e0e0;
+    --text-dim: #a0a0a0;
+    --accent: #7e57c2; /* Roxo Streamer */
+    --accent-hover: #9575cd;
+    --border: #333333;
+    
+    /* Dimensões */
+    --sidebar-width: 260px;
+}

@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-darker);
+    color: var(--text-main);
+    overflow: hidden; /* Evita scroll na página principal */
+}
+
+#app-container {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Toolbars (Laterais) */
+#toolbar, #properties-panel {
+    width: var(--sidebar-width);
+    background-color: var(--bg-dark);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+}
+
+#properties-panel {
+    border-right: none;
+    border-left: 1px solid var(--border);
+}
+
+/* Área Central do Canvas */
+#canvas-area {
+    flex-grow: 1;
+    background-color: #0a0a0a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.canvas-container-wrapper {
+    box-shadow: 0 0 50px rgba(0,0,0,0.5);
+    background-color: white; /* Simula o fundo do canvas */
+}
+
+/* Botões e Controles */
+button {
+    background-color: var(--bg-light);
+    color: white;
+    border: 1px solid var(--border);
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    text-align: left;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: var(--accent);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid var(--border);
+    margin: 10px 0;
+}
+
+h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 15px;
+}
+/* Estilos dos Controles de Propriedades */
+.control-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.control-group input {
+    width: 100%;
+    padding: 8px;
+    background-color: var(--bg-light);
+    border: 1px solid var(--border);
+    color: white;
+    border-radius: 4px;
+}
+/* Layer List Styling */
+#layers-list {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.layer-item {
+    background-color: var(--bg-light);
+    padding: 8px 12px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    cursor: pointer;
+    border: 1px solid transparent;
+}
+
+.layer-item:hover {
+    border-color: var(--accent);
+}
+
+.layer-item.active {
+    background-color: var(--accent);
+}
+
+.layer-name {
+    flex-grow: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.layer-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.layer-actions button {
+    padding: 2px 5px;
+    margin-bottom: 0;
+    font-size: 10px;
+    min-width: 24px;
+    height: 24px;
+    text-align: center;
+    background-color: transparent;
+}
+
+.layer-actions button:hover {
+    background-color: rgba(255,255,255,0.1);
+}
